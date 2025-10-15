@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard - Info Tech Pro</title>
+<link rel="stylesheet" href="student_style.css">
+<script src="https://kit.fontawesome.com/a2e0b1d6a0.js" crossorigin="anonymous"></script>
+</head>
+<body class="app">
+
+<!-- NAVIGATION -->
+<header class="nav-wrap">
+  <div class="container nav">
+    <div class="brand">
+      <a href="#" class="logo">
+        Info Tech Pro <span class="accent">•</span>
+        <span class="logo-glow"></span>
+      </a>
+    </div>
+    <ul class="nav-links">
+      <li><button id="logoutBtn">Logout</button></li>
+    </ul>
+    <button class="nav-toggle"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <h1 class="title">Welcome, Student!</h1>
+    <p class="subtitle">Start learning ICT interactively. Choose a lesson below to begin coding.</p>
+    <div class="hero-cta">
+      <button class="btn primary" onclick="location.href='html_intro.html'"><i class="fas fa-code"></i> HTML Basics</button>
+      <button class="btn secondary" onclick="location.href='css_intro.html'"><i class="fas fa-paint-brush"></i> CSS Basics</button>
+      <button class="btn secondary" onclick="location.href='js_intro.html'"><i class="fas fa-terminal"></i> JavaScript Basics</button>
+    </div>
+  </div>
+</section>
+
+<!-- LESSON CARDS -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Available Lessons</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-code"></i></div>
+        <h3>HTML Introduction</h3>
+        <p>Learn the structure of web pages and basic HTML tags.</p>
+        <div class="card-actions">
+          <button class="btn primary" onclick="location.href='html_intro.html'">Start</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+        <h3>CSS Styling</h3>
+        <p>Style your web pages using colors, fonts, layouts, and effects.</p>
+        <div class="card-actions">
+          <button class="btn primary" onclick="location.href='css_intro.html'">Start</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-terminal"></i></div>
+        <h3>JavaScript Basics</h3>
+        <p>Add interactivity to your web pages with JavaScript programming.</p>
+        <div class="card-actions">
+          <button class="btn primary" onclick="location.href='js_intro.html'">Start</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAT PREVIEW -->
+<section class="section section-accent">
+  <div class="container split">
+    <div>
+      <h2 class="section-title">Live Chat</h2>
+      <p>Ask your questions and get guidance from teachers in real-time!</p>
+      <button class="btn secondary" onclick="openChat()">Join Chat</button>
+    </div>
+    <div class="chat-preview-card">
+      <div class="preview-msg from-student">Student: How do I create my first webpage?</div>
+      <div class="preview-msg">Teacher: Click on HTML Basics to start your first interactive lesson!</div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAT MODAL -->
+<div id="chatModal" class="modal">
+  <div class="modal-panel">
+    <button class="modal-close" onclick="closeChat()">&times;</button>
+    <div class="modal-head">
+      <h3>Live Chat</h3>
+      <p class="muted">Role: Student (Demo)</p>
+    </div>
+    <div class="chat-panel">
+      <div id="chatMessages" class="chat-body">
+        <div class="chat-msg teacher show">Teacher: Welcome! Ask your ICT questions here.</div>
+      </div>
+      <div class="chat-form">
+        <input type="text" id="chatInput" placeholder="Type your question..." />
+        <button onclick="sendMessage()" class="btn primary">Send</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="student_dashboard.js"></script>
+</body>
+</html>
+
